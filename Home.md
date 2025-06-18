@@ -1,3 +1,4 @@
+<html>
 <body bgcolor="green">
 
 <U><B> About Remote X Application<B></U><br><br>
@@ -13,3 +14,4 @@ Thru Web7(Oj7) Programming Language Java/j2ee ,Dotnet, etc
 are connected. It will be revealed after the complete release of
 Remote X Application for Web7(OJ7),java, C#, python, Go, etc.<br>
 </body>
+</html>
